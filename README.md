@@ -2,9 +2,11 @@
 
 **A private, local-first debt-payoff planner.** Enter your debts and a monthly budget. ClearPath simulates every month until you are debt-free, compares payoff strategies and lets you try what-if scenarios. It answers one question: *when will I be debt-free, and how much interest can I save?*
 
-**Live demo:** _add your Vercel URL here_
+**Live demo:** [https://clearpath-two-nu.vercel.app/]
 
-![ClearPath dashboard](docs/screenshot.png)
+![ClearPath dashboard](docs/s2.png)
+![ClearPath dashboard](docs/s1.png)
+![ClearPath Strategy](docs/s3.png)
 _Screenshot placeholder: add `docs/screenshot.png` (or a GIF) of the dashboard._
 
 ---
